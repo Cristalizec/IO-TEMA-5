@@ -1,0 +1,15 @@
+9.2,1,1,1000,(untitled)
+"POM for Windows 5.2 Build 0.121 Taylor edition 12"
+1,1,0,0,0,0,0
+0,1,0,0,1,0,0
+2,False,0,0,0,0,0,0
+4,1
+1
+dummy, 0, 0,
+dummy, 0, 1,
+Arrival rate(lambda), 0, 10,
+Service rate(mu), 0, 15,
+Number of servers, 0, 1,
+-1, -1
+done
+""
